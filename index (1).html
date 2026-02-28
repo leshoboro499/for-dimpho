@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For Dimpho · From Makoae Leshoboro</title>
+  <!-- Font Awesome for hearts -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 1rem;
+      /* ===== BACKGROUND: DIMPHO.JPG ===== */
+      background-image: url('dimpho.jpg');
+      background-size: cover;
+      background-position: center;
+      background-attachment: fixed;
+      background-repeat: no-repeat;
+      position: relative;
+    }
+
+    /* main card container - completely transparent */
+    .card {
+      max-width: 500px;
+      width: 100%;
+      background: transparent;
+      border-radius: 40px;
+      padding: 2rem 2rem 1.5rem;
+      margin: 0.5rem auto;
+      position: relative;
+      z-index: 1;
+      border: 2px solid rgba(255, 182, 193, 0.3); /* soft pink border */
+    }
+
+    /* ===== TITLE HERE (top) - REMAINS WHITE ===== */
+    .title-section {
+      text-align: center;
+      margin-bottom: 2rem;
+      border-bottom: 2px dashed rgba(255, 182, 193, 0.7);
+      padding-bottom: 1rem;
+    }
+
+    .title-section h1 {
+      font-size: 2.2rem;
+      color: #ffffff;  /* WHITE TITLE */
+      font-weight: 800;
+      letter-spacing: 1px;
+      line-height: 1.2;
+      text-shadow: 2px 2px 8px #000000;
+    }
+
+    .title-section .sub {
+      color: #ffffff;  /* WHITE SUBTITLE */
+      font-size: 1rem;
+      margin-top: 0.3rem;
+      font-weight: 600;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    /* ===== PARAGRAPHS / STORY HERE - NOW PINK ===== */
+    .story-section {
+      margin: 1.5rem 0;
+    }
+
+    .story-section p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #ffb6c1;  /* PINK text */
+      margin-bottom: 1.2rem;
+      background: transparent;
+      padding: 1rem 1.2rem;
+      border-radius: 24px;
+      border: 1px solid rgba(255, 182, 193, 0.3);
+      font-weight: 600;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .story-section .heart-divider {
+      text-align: center;
+      color: #ffb6c1;  /* PINK hearts */
+      margin: 1rem 0;
+      font-size: 1.2rem;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    /* ===== PICTURE HERE ===== */
+    .picture-section {
+      text-align: center;
+      margin: 2rem 0;
+    }
+
+    .picture-label {
+      font-size: 0.8rem;
+      color: #ffb6c1;  /* PINK label */
+      letter-spacing: 2px;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    .image-frame {
+      display: flex;
+      justify-content: center;
+    }
+
+    .circle-img {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #ffb6c1;  /* PINK border */
+      outline: 3px solid #ff69b4;
+      box-shadow: 0 0 20px rgba(255, 105, 180, 0.8);
+      background: transparent;
+    }
+
+    /* ===== CONCLUSION HERE - NOW PINK ===== */
+    .conclusion-section {
+      margin: 2rem 0 1rem;
+      text-align: center;
+      background: transparent;
+      padding: 1.5rem;
+      border-radius: 40px;
+      border: 2px solid rgba(255, 182, 193, 0.4);
+    }
+
+    .conclusion-section h3 {
+      font-size: 1.5rem;
+      color: #ffb6c1;  /* PINK heading */
+      margin-bottom: 0.8rem;
+      text-shadow: 2px 2px 8px black;
+    }
+
+    .conclusion-section p {
+      font-size: 1rem;
+      color: #ffb6c1;  /* PINK text */
+      font-style: italic;
+      font-weight: 600;
+      text-shadow: 2px 2px 5px black;
+    }
+
+    /* footer message - the I LOVE YOU DIMPHO ANTEREKE */
+    .footer-message {
+      background: rgba(0, 0, 0, 0.3);
+      padding: 1.2rem;
+      border-radius: 30px;
+      margin-top: 1.5rem;
+      text-align: center;
+      border: 1px solid #ffb6c1;
+    }
+
+    .footer-message .big-love {
+      font-size: 1.6rem;
+      font-weight: 900;
+      color: #ff4d4d;  /* KEEP RED for emphasis */
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      line-height: 1.3;
+      text-shadow: 3px 3px 8px black;
+    }
+
+    .footer-message .small-note {
+      color: #ffb6c1;  /* PINK text */
+      font-size: 0.8rem;
+      margin-top: 0.3rem;
+      font-weight: 500;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    hr {
+      border: 1px solid rgba(255, 182, 193, 0.3);
+      margin: 1rem 0;
+    }
+
+    /* tiny note at bottom */
+    .tiny-note {
+      text-align: center;
+      font-size: 0.6rem;
+      color: #ffb6c1;  /* PINK */
+      margin-top: 1rem;
+      font-weight: 600;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    /* heart icons color */
+    .fas.fa-heart {
+      color: #ffb6c1;  /* PINK hearts */
+    }
+
+    @media (max-width: 400px) {
+      .card { padding: 1.5rem; }
+      .title-section h1 { font-size: 1.8rem; }
+      .circle-img { width: 160px; height: 160px; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  
+  <!-- ========================================= -->
+  <!-- 1. TITLE HERE (top) - WHITE               -->
+  <!-- ========================================= -->
+  <div class="title-section">
+    <h1>FOR DIMPHO</h1>
+    <div class="sub">from Makoae · Leshoboro</div>
+    <div style="margin-top: 0.5rem; color: #ffb6c1;">
+      <i class="fas fa-heart"></i> <i class="fas fa-heart"></i> <i class="fas fa-heart"></i>
+    </div>
+  </div>
+
+  <!-- ========================================= -->
+  <!-- 2. PARAGRAPHS / STORY HERE (PINK)         -->
+  <!-- ========================================= -->
+  <div class="story-section">
+    
+    <p>
+      <i class="fas fa-heart" style="color:#ffb6c1; font-size:0.9rem; margin-right:0.3rem;"></i>
+      I still remember that day at the shop in Makoae. You walked in, and my heart stopped. 
+      I asked for your number, and you smiled and gave it to me. That moment is forever mine.
+    </p>
+
+    <div class="heart-divider">❤️ ❤️ ❤️</div>
+
+    <p>
+      We talked on WhatsApp, and your messages became the best part of my days. Then you went quiet. 
+      You promised you'd answer the next day, and I'm still waiting — because some hearts are worth waiting for.
+    </p>
+
+    <div class="heart-divider">❤️ ❤️ ❤️</div>
+
+    <p>
+      You didn't tell me it was your birthday. But I found out. I think about you every day, Dimpho. 
+      Even though you're far now, you're always close in my heart.
+    </p>
+  </div>
+
+  <!-- ========================================= -->
+  <!-- 3. PICTURE HERE (MOTHEBA.JPG circular)    -->
+  <!-- ========================================= -->
+  <div class="picture-section">
+    <div class="picture-label">❤️ HER BEAUTIFUL FACE ❤️</div>
+    <div class="image-frame">
+      <!-- 
+        ****************************************************
+        ⭐ USING MOTHEBA.JPG FOR THE CIRCLE PHOTO ⭐
+        ****************************************************
+      -->
+      <img 
+        src="motheba.jpg" 
+        alt="Dimpho - Motheba" 
+        class="circle-img"
+        onerror="this.onerror=null; this.src='data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22200%22%20height%3D%22200%22%20viewBox%3D%220%200%20200%20200%22%3E%3Ccircle%20cx%3D%22100%22%20cy%3D%22100%22%20r%3D%2298%22%20fill%3D%22%23ffc0cb%22%2F%3E%3Ctext%20x%3D%22100%22%20y%3D%22130%22%20font-size%3D%2270%22%20text-anchor%3D%22middle%22%20fill%3D%22%23b22222%22%3E❤️%3C%2Ftext%3E%3C%2Fsvg%3E'"
+      >
+    </div>
+    <p style="font-size:0.7rem; color:#ffb6c1; margin-top:0.5rem; font-weight:600; text-shadow:1px 1px 3px black;">Her beautiful smile</p>
+  </div>
+
+  <!-- ========================================= -->
+  <!-- 4. CONCLUSION HERE (PINK)                 -->
+  <!-- ========================================= -->
+  <div class="conclusion-section">
+    <h3>HAPPY BIRTHDAY DIMPHO</h3>
+    <p>
+      I made this just for you. Every line of code has a piece of my heart. 
+      I hope one day you'll see this and know how much you mean to me.
+    </p>
+    <div style="margin-top: 1rem; font-size: 1.2rem;">
+      <i class="fas fa-heart" style="color:#ffb6c1;"></i>
+      <i class="fas fa-heart" style="color:#ffb6c1; margin:0 0.5rem;"></i>
+      <i class="fas fa-heart" style="color:#ffb6c1;"></i>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- ========================================= -->
+  <!-- FOOTER: I LOVE YOU DIMPHO ANTEREKE        -->
+  <!-- ========================================= -->
+  <div class="footer-message">
+    <div class="big-love">
+      I LOVE YOU <br> DIMPHO ANTEREKE
+    </div>
+    <div class="small-note">
+      <i class="fas fa-heart"></i> from Makoae, with all my heart <i class="fas fa-heart"></i>
+    </div>
+  </div>
+
+  <!-- tiny note -->
+  <div class="tiny-note">
+    i'm still waiting for your reply, but i'll never stop caring
+  </div>
+
+</div>
+<!-- end card -->
+
+<!-- 
+  ********************************************************
+  COLOR SCHEME:
+  - TITLE: WHITE (remains white)
+  - EVERYTHING ELSE: PINK (#ffb6c1)
+  - FOOTER "I LOVE YOU" : RED (kept for emphasis)
+  
+  FILES NEEDED:
+  - BACKGROUND: dimpho.jpg
+  - CIRCLE PHOTO: motheba.jpg
+  ********************************************************
+-->
+
+</body>
+</html>
